@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(175, 213, 255);
+}
+.navbar{
+    display: flex; align-items: center;  justify-content: space-between;  padding: 70px;
+}
+
+.cart img{
+    width: 30px; height: 30px;
+}
+
+.divider{
+    display: block; margin: 20px auto;
+}
+
+.settings{
+  display: flex; gap: 40px; margin-left: 30px;
+}
+
+.design{
+  display: flex; gap: 30px; padding-left: 10px; font-size: 20px;
+}
+
+.box{
+    width: 400px; height:680px; background-color: rgb(19, 50, 145);margin-top: 80px; margin-left: 30px; border-radius: 30px; padding: 30px; font-size: 20px; color: white;
+}
+.box img{
+    width: 395px; height:500px;
+}
+
+.addtobasket{
+     width: 200px; height:60px; background-color: rgb(255, 255, 255); border-radius: 30px; margin-left: 90px; color: rgb(19, 50, 145); display: flex; justify-content: center; align-items: center;
+}
+
+footer{
+  text-align: center;font-size: 20px; color: rgb(0, 0, 0); margin-top: 50px;
+}

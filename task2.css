@@ -1,0 +1,30 @@
+body {
+    background-color: rgb(203, 200, 200); font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.box{
+    background-color:#ffffff; width:900px; padding:40px; margin:auto; border-radius:20px;
+}
+
+.title{
+    text-align:center; color:#3e970a; font-size:100px; font-weight: bold;
+}
+
+.subtitles{
+    text-align:center;
+    color:#3e970a;
+    font-size:60px;
+}
+
+.greenbox{
+   background-color: #3e970a; width:800px; padding:20px; margin:auto; border-radius:20px;
+}
+
+.subtitle2{
+    text-align: left; color: #ffffff; font-size:60px;margin-top: 0;
+    margin-bottom: 0;
+}
+
+.para{
+    color: #ffffff;
+}
